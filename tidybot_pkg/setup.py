@@ -7,7 +7,7 @@ package_name = 'tidybot_pkg'
 setup(
     name=package_name,
     version='1.0.0',
-    packages=[package_name, f'{package_name}.utils'],
+    packages=[package_name],
     data_files=[
         ('share/ament_index/resource_index/packages',
             ['resource/' + package_name]),
@@ -17,17 +17,14 @@ setup(
     ],
     install_requires=['setuptools'],
     zip_safe=True,
-    maintainer='Senior Robotics Engineer',
-    maintainer_email='codewitted@gmail.com',
-    description='Autonomous object clearing system for AgileX Limo (TidyBot Coursework Benchmark)',
+    maintainer='MSc Student',
+    maintainer_email='student@university.ac.uk',
+    description='MSc Coursework: TidyBot Autonomous Object Clearing',
     license='Apache-2.0',
     tests_require=['pytest'],
     entry_points={
         'console_scripts': [
-            'brain = tidybot_pkg.brain_node:main',
-            'perception = tidybot_pkg.perception_node:main',
-            'controller = tidybot_pkg.controller_node:main',
-            'logger = tidybot_pkg.logger_node:main',
+            'tidybot_node = tidybot_pkg.tidybot_main:main'
         ],
     },
 )
