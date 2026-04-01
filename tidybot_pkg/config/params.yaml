@@ -1,0 +1,26 @@
+# TidyBot Configuration Parameters
+brain_node:
+  ros__parameters:
+    complexity_level: 2 # Level 1: Basic, Level 2: Selective, Level 3: Obstacles
+    search_speed: 0.5
+    push_duration: 3.0
+    
+perception_node:
+  ros__parameters:
+    color_thresholds:
+      blue_min: [100, 150, 0]
+      blue_max: [140, 255, 255]
+      red_min: [0, 150, 50]
+      red_max: [10, 255, 255]
+    min_contour_area: 500
+    
+controller_node:
+  ros__parameters:
+    safety_distance: 0.3 # Distance in meters for LiDAR avoidance
+    max_linear_speed: 0.4
+    max_angular_speed: 1.0
+    
+logger_node:
+  ros__parameters:
+    log_file: "tidybot_metrics.json"
+    periodic_save_interval: 5.0
